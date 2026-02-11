@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" async></script>
+    <style>
+        .highlight {
+            background-color: yellow;
+            color: red;
+            font-weight: bold;
+            height: 30px;
+            padding: 5px;
+        }
+
+        #buyBtn {
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            background-color: lightgray;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .active-btn {
+            background-color: green;
+            color: white;
+            /* transform: scale(1.05); */
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            transition: 0.3s;
+        }
+
+        .dark-mode {
+            background-color: black;
+            color: white;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <p id="Para" class="highlight">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat, eligendi.</p>
+
+    <button id="addBtn">Add Highlight</button>
+
+    <button id="removeBtn">Remove Highlight</button>
+
+    <button id="toggleBtn">Toggle Highlight</button>
+
+    <button id="checkBtn">Check Highlight</button>
+
+    <button id="buyBtn" class="active-btn">Buy Now</button>
+    <br><br>
+    <h1>Welcome to My Website</h1>
+    <p>This is a simple dark mode example.</p>
+    <button id="darkModeBtn">Dark Mode</button>
+</body>
+
+</html>
